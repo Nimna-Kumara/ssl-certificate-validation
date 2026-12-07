@@ -159,6 +159,29 @@ function refresh(){
     writeData($data, __DIR__ . '\..\data\domains.json');
 }
 
-refresh();
+function addNewDomain(string $domain){
+
+    $data = readData();
+    $nextID = count($data['domains']) + 1;
+    $data['domains'][] = [
+        'id' => $nextID,
+        'name' => $domain,
+        'subject' => null,
+        'not_before' => null,
+        'not_after' => null,
+        'validity' => null,
+        'Duration' => null
+    ];
+
+    writeData($data, __DIR__ . '\..\data\domains.json');
+    
+}
+
+function deleteDomain(){
+
+    $data = readData();
+
+    writeData($data, __DIR__ . '\..\data\domains.json');
+}
 
 ?>

@@ -1,0 +1,50 @@
+{
+    "updated_at": "2026-12-07 12:43:45",
+    "domains": [
+        {
+            "id": 1,
+            "name": "ncsu.pdn.ac.lk",
+            "subject": "ncsu.pdn.ac.lk",
+            "not_before": "2026-12-06 01:08:39",
+            "not_after": "2027-03-06 01:08:38",
+            "validity": "Remaining",
+            "Duration": "88 days, 12 hours, 24 minutes, 54 seconds"
+        },
+        {
+            "id": 2,
+            "name": "eng.pdn.ac.lk",
+            "subject": "eng.pdn.ac.lk",
+            "not_before": "2026-12-05 01:09:52",
+            "not_after": "2027-03-05 01:09:51",
+            "validity": "Remaining",
+            "Duration": "87 days, 12 hours, 26 minutes, 7 seconds"
+        },
+        {
+            "id": 3,
+            "name": "sci.pdn.ac.lk",
+            "subject": "sci.pdn.ac.lk",
+            "not_before": "2026-12-04 13:47:03",
+            "not_after": "2027-03-04 13:47:02",
+            "validity": "Remaining",
+            "Duration": "87 days, 1 hours, 3 minutes, 17 seconds"
+        },
+        {
+            "id": 4,
+            "name": "example.com",
+            "subject": "example.com",
+            "not_before": "2026-11-25 05:18:34",
+            "not_after": "2027-02-23 05:23:08",
+            "validity": "Remaining",
+            "Duration": "77 days, 16 hours, 39 minutes, 23 seconds"
+        },
+        {
+            "id": 5,
+            "name": "google.com",
+            "subject": "*.google.com",
+            "not_before": "2026-11-03 13:56:50",
+            "not_after": "2027-01-26 13:56:49",
+            "validity": "Remaining",
+            "Duration": "50 days, 1 hours, 13 minutes, 4 seconds"
+        }
+    ]
+}
